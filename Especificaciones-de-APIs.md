@@ -11,6 +11,7 @@ Mira **Deployment** para conocer como desplegar el proyecto.
 ## Pre-requisitos 📋
 
 1. Ejecutar el comando **npm install -g anypoint-cli-v4** para instalar **Anypoint CLI**. 
+2. Ejecutar el comando **anypoint-cli-v4 plugins:install anypoint-cli-designcenter-plugin** para instalar el plugin de **Anypoint Design Center**
 
 ## Instalación 🔧
 
